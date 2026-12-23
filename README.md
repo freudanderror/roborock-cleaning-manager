@@ -4,6 +4,10 @@ A Home Assistant **dashboard card** (Lovelace) for Roborock robot vacuums using 
 
 > This is a frontend card, not an integration. It builds on the core Roborock integration.
 
+<!-- -->
+
+> **Heads-up:** This card was vibe coded. It is a simple cleaning control shared for everyone who needs one. It's a small hobby project, not a polished product. Issues and pull requests are welcome.
+
 - Animated status picture (docked, cleaning, returning, paused, idle, error)
 - Room selection with checkboxes, cleaned in the configured order
 - Suction level and any select setting of the device (e.g. mop mode, mop intensity)
