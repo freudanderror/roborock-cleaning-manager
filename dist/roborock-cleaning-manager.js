@@ -1,5 +1,5 @@
 /* Roborock Cleaning Manager - MIT License */
-const RRC_VERSION = "0.1.0";
+const RRC_VERSION = "0.1.1";
 
 const RRC_T = {
   en: {
